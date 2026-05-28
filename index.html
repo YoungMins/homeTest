@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn - Master the Art of Minimalist Design</title>
+  <meta name="description" content="Master the art of minimalist design in the modern era. Strip away the unnecessary and focus on typography, spatial relationships, and purposeful white space.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Load Manrope and JetBrains Mono fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="main-nav">
+    <div class="nav-container">
+      <div class="logo">Learn</div>
+      
+      <nav class="nav-links">
+        <a href="#courses" id="nav-courses">Courses</a>
+        <a href="#instructors" id="nav-instructors">Instructors</a>
+        <a href="#resources" id="nav-resources">Resources</a>
+        <a href="#pricing" id="nav-pricing">Pricing</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="btn-signin" id="btn-sign-in">Sign In</button>
+        <button class="btn-primary" id="btn-get-started">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <h1 class="hero-title">
+          <span>Master the Art of Minimalist</span>
+          <span>Design in the Modern Era</span>
+        </h1>
+        
+        <div class="hero-image-wrapper">
+          <img src="http://localhost:3845/assets/0f083b7c71155d980963d4011ae91948982ba55e.png" 
+               alt="A serene mountain sunrise viewed from an airy, minimalist interior space" 
+               class="hero-image" 
+               id="hero-img">
+        </div>
+        
+        <div class="hero-intro">
+          <p>This comprehensive course strips away the unnecessary, focusing on core principles of spatial relationship, typography, and purposeful white space. Discover how less truly can be more in creating sophisticated digital experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo Roll Marquee Section -->
+    <section class="logo-roll-section">
+      <div class="marquee-wrapper">
+        <div class="marquee-track">
+          <!-- First set of logos -->
+          <div class="logo-item brand-vogue">VOGUE</div>
+          <div class="logo-item brand-monocle">MONOCLE</div>
+          <div class="logo-item brand-kinfolk">Kinfolk</div>
+          <div class="logo-item brand-cereal">CEREAL</div>
+          <div class="logo-item brand-museum">MUSEUM</div>
+          
+          <!-- Duplicated set of logos for infinite loop -->
+          <div class="logo-item brand-vogue">VOGUE</div>
+          <div class="logo-item brand-monocle">MONOCLE</div>
+          <div class="logo-item brand-kinfolk">Kinfolk</div>
+          <div class="logo-item brand-cereal">CEREAL</div>
+          <div class="logo-item brand-museum">MUSEUM</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Smart Insights (Metrics layout) -->
+    <section class="capabilities-section" id="capabilities-metrics">
+      <div class="section-header">
+        <span class="section-tag">Core Capabilities</span>
+        <h2 class="section-heading">Everything you need to<br>master your workflow</h2>
+      </div>
+      
+      <div class="capabilities-grid metrics-grid">
+        <!-- Visual Card (Left) -->
+        <div class="visual-card-container">
+          <div class="card-bg-wrap">
+            <img src="http://localhost:3845/assets/d052ab601b069e9fc828ab4b92107b90013ffb5b.png" alt="Desert background" class="card-bg-img">
+          </div>
+          
+          <!-- Floating Interactive Card -->
+          <div class="floating-card glassmorphic" id="metrics-card">
+            <!-- Card Header -->
+            <div class="card-header">
+              <div class="header-left">
+                <div class="gradient-dot">
+                  <div class="dot-glow"></div>
+                </div>
+                <div class="window-dots">
+                  <span class="window-dot"></span>
+                  <span class="window-dot"></span>
+                </div>
+              </div>
+              <div class="header-right">
+                <span class="card-title">ANALYTICS_DASHBOARD.IO</span>
+              </div>
+            </div>
+            
+            <!-- Card Content -->
+            <div class="card-content">
+              <!-- Metrics Grid -->
+              <div class="metrics-row">
+                <div class="metric-col" id="metric-retention">
+                  <span class="metric-label">RETENTION</span>
+                  <span class="metric-value">94.2%</span>
+                  <div class="metric-progress-bar">
+                    <div class="progress-fill" style="width: 94.2%;"></div>
+                  </div>
+                </div>
+                <div class="metric-col" id="metric-engagement">
+                  <span class="metric-label">ENGAGEMENT</span>
+                  <span class="metric-value">+12.4%</span>
+                  <div class="metric-progress-bar">
+                    <div class="progress-fill" style="width: 65%;"></div>
+                  </div>
+                </div>
+                <div class="metric-col" id="metric-focus">
+                  <span class="metric-label">FOCUS SCORE</span>
+                  <span class="metric-value">8.8</span>
+                  <div class="metric-progress-bar">
+                    <div class="progress-fill" style="width: 88%;"></div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Chart Area -->
+              <div class="chart-area" id="bar-chart">
+                <div class="grid-lines">
+                  <div class="grid-line"></div>
+                  <div class="grid-line"></div>
+                  <div class="grid-line"></div>
+                </div>
+                <div class="chart-bars">
+                  <div class="chart-bar" style="height: 73.19px;" data-height="73.19px"></div>
+                  <div class="chart-bar" style="height: 118.94px;" data-height="118.94px"></div>
+                  <div class="chart-bar" style="height: 54.89px;" data-height="54.89px"></div>
+                  <div class="chart-bar" style="height: 155.55px;" data-height="155.55px"></div>
+                  <div class="chart-bar" style="height: 91.50px;" data-height="91.50px"></div>
+                  <div class="chart-bar" style="height: 137.25px;" data-height="137.25px"></div>
+                  <div class="chart-bar" style="height: 36.59px;" data-height="36.59px"></div>
+                  <div class="chart-bar" style="height: 109.80px;" data-height="109.80px"></div>
+                  <div class="chart-bar" style="height: 82.34px;" data-height="82.34px"></div>
+                </div>
+              </div>
+              
+              <!-- Card Footer -->
+              <div class="card-footer">
+                <div class="footer-left">
+                  <img src="http://localhost:3845/assets/f940e24687a01495d65abb3933da290d67de6780.svg" alt="Live updates" class="icon-live">
+                  <span class="footer-text">Live updates enabled</span>
+                </div>
+                <div class="footer-right">
+                  <span class="hash-code">0X-FF-4492-B</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Interactive List (Right) -->
+        <div class="interactive-list-container">
+          <div class="list-title-area">
+            <img src="http://localhost:3845/assets/1b4fa23b66e029b1e33922b547ff2663586fc469.svg" alt="Insight icon" class="icon-title">
+            <h3 class="list-heading">Smart Insights</h3>
+          </div>
+          <p class="list-description">Your environment will surface patterns and uncover root causes, then offer pathways on how to structure your studies to improve retention, based on the academic objectives you choose.</p>
+          
+          <div class="reveal-list" id="list-s1">
+            <div class="reveal-item active" id="s1-item-1" data-target="objective">
+              <div class="divider-progress"></div>
+              <h4 class="item-title">Choose an objective</h4>
+            </div>
+            <div class="reveal-item" id="s1-item-2" data-target="insights">
+              <div class="divider-progress"></div>
+              <h4 class="item-title">Generate insights</h4>
+            </div>
+            <div class="reveal-item" id="s1-item-3" data-target="validate">
+              <div class="divider-progress"></div>
+              <h4 class="item-title">Validate at scale</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Smart Insights (Swapped Layout - Code layout) -->
+    <section class="capabilities-section" id="capabilities-code">
+      <div class="section-header">
+        <span class="section-tag">Core Capabilities</span>
+        <h2 class="section-heading">Everything you need to<br>master your workflow</h2>
+      </div>
+      
+      <div class="capabilities-grid code-grid">
+        <!-- Interactive List (Left) -->
+        <div class="interactive-list-container">
+          <div class="list-title-area">
+            <img src="http://localhost:3845/assets/1b4fa23b66e029b1e33922b547ff2663586fc469.svg" alt="Insight icon" class="icon-title">
+            <h3 class="list-heading">Smart Insights</h3>
+          </div>
+          <p class="list-description">Your environment will surface patterns and uncover root causes, then offer pathways on how to structure your studies to improve retention, based on the academic objectives you choose.</p>
+          
+          <div class="reveal-list" id="list-s2">
+            <div class="reveal-item active" id="s2-item-1" data-target="code-fn1">
+              <div class="divider-progress"></div>
+              <h4 class="item-title">Choose an objective</h4>
+            </div>
+            <div class="reveal-item" id="s2-item-2" data-target="code-fn2">
+              <div class="divider-progress"></div>
+              <h4 class="item-title">Generate insights</h4>
+            </div>
+            <div class="reveal-item" id="s2-item-3" data-target="code-fn3">
+              <div class="divider-progress"></div>
+              <h4 class="item-title">Validate at scale</h4>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Visual Card (Right) -->
+        <div class="visual-card-container">
+          <div class="card-bg-wrap">
+            <img src="http://localhost:3845/assets/c1525ef5ebb9abb3b4d7b5e125f8ce73e052c63c.png" alt="River estuary background" class="card-bg-img">
+          </div>
+          
+          <!-- Floating Interactive Card (Code Editor) -->
+          <div class="floating-card glassmorphic code-card-glow" id="code-card">
+            <!-- Card Header -->
+            <div class="card-header">
+              <div class="header-left">
+                <div class="window-controls">
+                  <span class="control-dot close-dot"></span>
+                  <span class="control-dot minimize-dot"></span>
+                  <span class="control-dot expand-dot"></span>
+                </div>
+              </div>
+              <div class="header-right">
+                <span class="card-title" id="code-file-name">INSIGHT_GENERATOR.JS</span>
+              </div>
+            </div>
+            
+            <!-- Code content -->
+            <div class="code-editor-body">
+              <pre class="code-snippet active" id="code-snippet-1"><code><div class="code-line"><span class="line-num">1</span><span class="keyword">async function</span> <span class="function">generateInsight</span>(<span class="param">context</span>) {</div><div class="code-line"><span class="line-num">2</span>  <span class="keyword">const</span> <span class="variable">patterns</span> = <span class="keyword">await</span> <span class="variable">AI</span>.<span class="function">analyze</span>(<span class="param">context</span>.<span class="property">data</span>);</div><div class="code-line"><span class="line-num">3</span></div><div class="code-line"><span class="line-num">4</span>  <span class="keyword">return</span> <span class="variable">patterns</span>.<span class="function">map</span>(<span class="param">p</span> => ({</div><div class="code-line"><span class="line-num">5</span>    title: <span class="param">p</span>.<span class="property">concept</span>,</div><div class="code-line"><span class="line-num">6</span>    confidence: <span class="number">0.98</span>,</div><div class="code-line"><span class="line-num">7</span>    relevance: <span class="string">'high'</span></div><div class="code-line"><span class="line-num">8</span>  }));</div><div class="code-line"><span class="line-num">9</span>}</div></code></pre>
+
+              <pre class="code-snippet" id="code-snippet-2"><code><div class="code-line"><span class="line-num">1</span><span class="keyword">async function</span> <span class="function">extractCorePatterns</span>(<span class="param">dataset</span>) {</div><div class="code-line"><span class="line-num">2</span>  <span class="keyword">const</span> <span class="variable">insights</span> = [];</div><div class="code-line"><span class="line-num">3</span>  <span class="keyword">for</span> (<span class="keyword">const</span> <span class="variable">item</span> <span class="keyword">of</span> <span class="variable">dataset</span>) {</div><div class="code-line"><span class="line-num">4</span>    <span class="keyword">if</span> (<span class="variable">item</span>.<span class="property">score</span> > <span class="number">0.85</span>) {</div><div class="code-line"><span class="line-num">5</span>      <span class="variable">insights</span>.<span class="function">push</span>(<span class="keyword">await</span> <span class="variable">AI</span>.<span class="function">generate</span>(<span class="variable">item</span>));</div><div class="code-line"><span class="line-num">6</span>    }</div><div class="code-line"><span class="line-num">7</span>  }</div><div class="code-line"><span class="line-num">8</span>  <span class="keyword">return</span> <span class="variable">insights</span>;</div><div class="code-line"><span class="line-num">9</span>}</div></code></pre>
+
+              <pre class="code-snippet" id="code-snippet-3"><code><div class="code-line"><span class="line-num">1</span><span class="keyword">async function</span> <span class="function">validateAtScale</span>(<span class="param">insights</span>, <span class="param">rules</span>) {</div><div class="code-line"><span class="line-num">2</span>  <span class="keyword">const</span> <span class="variable">validator</span> = <span class="keyword">new</span> <span class="class-name">Validator</span>(<span class="variable">rules</span>);</div><div class="code-line"><span class="line-num">3</span>  <span class="keyword">const</span> <span class="variable">results</span> = <span class="keyword">await</span> <span class="variable">validator</span>.<span class="function">check</span>(<span class="variable">insights</span>);</div><div class="code-line"><span class="line-num">4</span>  </div><div class="code-line"><span class="line-num">5</span>  <span class="keyword">return</span> {</div><div class="code-line"><span class="line-num">6</span>    isValid: <span class="variable">results</span>.<span class="property">validCount</span> === <span class="variable">insights</span>.<span class="property">length</span>,</div><div class="code-line"><span class="line-num">7</span>    coverage: <span class="variable">results</span>.<span class="property">coverageRatio</span>,</div><div class="code-line"><span class="line-num">8</span>    timestamp: <span class="class-name">Date</span>.<span class="function">now</span>()</div><div class="code-line"><span class="line-num">9</span>  };</div><div class="code-line"><span class="line-num">10</span>}</div></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sign Off Section (Rich aesthetic liquid background orbs) -->
+    <section class="signoff-section">
+      <!-- Glowing Animated Liquid Orbs -->
+      <div class="liquid-orbs-container">
+        <div class="liquid-orb orb-blue"></div>
+        <div class="liquid-orb orb-pink"></div>
+        <div class="liquid-orb orb-yellow"></div>
+        <div class="liquid-orb orb-green"></div>
+        <div class="liquid-orb orb-purple"></div>
+        <div class="orb-overlay-fade"></div>
+      </div>
+      
+      <div class="signoff-content">
+        <span class="section-tag text-right">Core Capabilities</span>
+        <div class="signoff-title-wrap">
+          <h2 class="signoff-title">Ready to elevate your digital<br>experience?</h2>
+        </div>
+        <div class="signoff-desc-wrap">
+          <p class="signoff-desc">Join thousands of designers who have already mastered the art of minimal design and fundamentally changed how they structure their work.</p>
+        </div>
+        <div class="signoff-action">
+          <button class="btn-cta" id="btn-cta">Start Learning Now</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">Learn</div>
+      
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+      </div>
+      
+      <div class="footer-copy">
+        &copy; 2024 Learning Platform. Built with intention.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script for page interactions -->
+  <script src="app.js"></script>
+</body>
+</html>
